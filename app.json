@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "SafeCharge",
+    "slug": "safecharge",
+    "owner": "bjstitch",
+    "scheme": "safecharge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.bjstitch.app",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "@react-native-google-signin/google-signin",
+      "expo-web-browser"
+    ],
+    "android": {
+      "package": "com.bjstitch.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#33CCFF"
+      }
+    }
+  }
+}

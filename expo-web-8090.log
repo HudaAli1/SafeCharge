@@ -1,0 +1,74 @@
+Starting project at C:\Users\huda-\OneDrive\Desktop\SafeCharge Project\Safecharge-main
+Starting Metro Bundler
+Waiting on http://localhost:8090
+Logs for your project will appear below.
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓░░░░░░░░░░ 40.6% (324/511)
+Web Bundled 6842ms node_modules\expo\AppEntry.js (1151 modules)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 97.1% (1134/1151)
+Web node_modules\expo\AppEntry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 3052ms node_modules\expo\AppEntry.js (1 module)
+ LOG  [web] Logs will appear in the browser console
+ LOG  [web] Logs will appear in the browser console
+Unable to resolve "../services/authService" from "screens\LoginScreen.js"
+[0m [90m 17 |[39m   [33mView[39m[33m,[39m
+ [90m 18 |[39m } [36mfrom[39m [32m"react-native"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 19 |[39m [36mimport[39m { loginWithEmail[33m,[39m loginWithGoogle } [36mfrom[39m [32m"../services/authService"[39m[33m;[39m
+ [90m    |[39m                                                  [31m[1m^[22m[39m
+ [90m 20 |[39m
+ [90m 21 |[39m [33mWebBrowser[39m[33m.[39mmaybeCompleteAuthSession()[33m;[39m
+ [90m 22 |[39m[0m
+
+Import stack:
+
+ screens\LoginScreen.js
+ | import "../services/authService"
+
+ App.js
+ | import "./screens/LoginScreen"
+
+ node_modules\expo\AppEntry.js
+ | import "../../App"
+
+ 
+ | import "./node_modules/expo/AppEntry"
+
+Unable to resolve "./screens/ForgotPasswordScreen" from "App.js"
+[0m [90m 13 |[39m [36mimport[39m [33mChargingHistoryScreen[39m [36mfrom[39m [32m"./screens/ChargingHistoryScreen"[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mDashboardScreen[39m [36mfrom[39m [32m"./screens/DashboardScreen"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 15 |[39m [36mimport[39m [33mForgotPasswordScreen[39m [36mfrom[39m [32m"./screens/ForgotPasswordScreen"[39m[33m;[39m
+ [90m    |[39m                                   [31m[1m^[22m[39m
+ [90m 16 |[39m [36mimport[39m [33mLoginScreen[39m [36mfrom[39m [32m"./screens/LoginScreen"[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33mOnboardingScreen[39m [36mfrom[39m [32m"./screens/OnboardingScreen"[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33mRegisterScreen[39m [36mfrom[39m [32m"./screens/RegisterScreen"[39m[33m;[39m[0m
+
+Import stack:
+
+ App.js
+ | import "./screens/ForgotPasswordScreen"
+
+ node_modules\expo\AppEntry.js
+ | import "../../App"
+
+ 
+ | import "./node_modules/expo/AppEntry"
+
+Unable to resolve "./screens/OnboardingScreen" from "App.js"
+[0m [90m 15 |[39m [36mimport[39m [33mForgotPasswordScreen[39m [36mfrom[39m [32m"./screens/ForgotPasswordScreen"[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m [33mLoginScreen[39m [36mfrom[39m [32m"./screens/LoginScreen"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m [33mOnboardingScreen[39m [36mfrom[39m [32m"./screens/OnboardingScreen"[39m[33m;[39m
+ [90m    |[39m                               [31m[1m^[22m[39m
+ [90m 18 |[39m [36mimport[39m [33mRegisterScreen[39m [36mfrom[39m [32m"./screens/RegisterScreen"[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m [33mSafetyGuideScreen[39m [36mfrom[39m [32m"./screens/SafetyGuideScreen"[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m [33mSettingsScreen[39m [36mfrom[39m [32m"./screens/SettingsScreen"[39m[33m;[39m[0m
+
+Import stack:
+
+ App.js
+ | import "./screens/OnboardingScreen"
+
+ node_modules\expo\AppEntry.js
+ | import "../../App"
+
+ 
+ | import "./node_modules/expo/AppEntry"
+
